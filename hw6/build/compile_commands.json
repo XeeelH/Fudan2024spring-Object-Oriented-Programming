@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/Desktop/hw6/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\main.cpp.obj -c D:\\Desktop\\hw6\\main.cpp",
+  "file": "D:/Desktop/hw6/main.cpp",
+  "output": "CMakeFiles/my.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/hw6/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\Str.cpp.obj -c D:\\Desktop\\hw6\\Str.cpp",
+  "file": "D:/Desktop/hw6/Str.cpp",
+  "output": "CMakeFiles/my.dir/Str.cpp.obj"
+}
+]

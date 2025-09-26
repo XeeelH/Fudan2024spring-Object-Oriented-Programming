@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/Desktop/hw5/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\grade.cpp.obj -c D:\\Desktop\\hw5\\grade.cpp",
+  "file": "D:/Desktop/hw5/grade.cpp",
+  "output": "CMakeFiles/my.dir/grade.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/hw5/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\main.cpp.obj -c D:\\Desktop\\hw5\\main.cpp",
+  "file": "D:/Desktop/hw5/main.cpp",
+  "output": "CMakeFiles/my.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/hw5/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\Student_info.cpp.obj -c D:\\Desktop\\hw5\\Student_info.cpp",
+  "file": "D:/Desktop/hw5/Student_info.cpp",
+  "output": "CMakeFiles/my.dir/Student_info.cpp.obj"
+}
+]

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/Desktop/test6/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\main.cpp.obj -c D:\\Desktop\\test6\\main.cpp",
+  "file": "D:/Desktop/test6/main.cpp",
+  "output": "CMakeFiles/my.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/test6/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\Complex.cpp.obj -c D:\\Desktop\\test6\\Complex.cpp",
+  "file": "D:/Desktop/test6/Complex.cpp",
+  "output": "CMakeFiles/my.dir/Complex.cpp.obj"
+}
+]

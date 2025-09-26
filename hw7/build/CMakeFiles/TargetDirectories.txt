@@ -1,0 +1,3 @@
+D:/Desktop/c++/hw7/build/CMakeFiles/my.dir
+D:/Desktop/c++/hw7/build/CMakeFiles/ALL_BUILD.dir
+D:/Desktop/c++/hw7/build/CMakeFiles/ZERO_CHECK.dir

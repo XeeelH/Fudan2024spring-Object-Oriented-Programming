@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/Desktop/test-4/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\main.cpp.obj -c D:\\Desktop\\test-4\\main.cpp",
+  "file": "D:/Desktop/test-4/main.cpp",
+  "output": "CMakeFiles/my.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/test-4/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\stock.cpp.obj -c D:\\Desktop\\test-4\\stock.cpp",
+  "file": "D:/Desktop/test-4/stock.cpp",
+  "output": "CMakeFiles/my.dir/stock.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/test-4/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\good.cpp.obj -c D:\\Desktop\\test-4\\good.cpp",
+  "file": "D:/Desktop/test-4/good.cpp",
+  "output": "CMakeFiles/my.dir/good.cpp.obj"
+}
+]

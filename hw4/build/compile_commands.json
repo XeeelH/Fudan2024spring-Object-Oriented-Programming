@@ -1,0 +1,26 @@
+[
+{
+  "directory": "D:/Desktop/hw4/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\grade.cpp.obj -c D:\\Desktop\\hw4\\grade.cpp",
+  "file": "D:/Desktop/hw4/grade.cpp",
+  "output": "CMakeFiles/my.dir/grade.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/hw4/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\main.cpp.obj -c D:\\Desktop\\hw4\\main.cpp",
+  "file": "D:/Desktop/hw4/main.cpp",
+  "output": "CMakeFiles/my.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/hw4/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\median.cpp.obj -c D:\\Desktop\\hw4\\median.cpp",
+  "file": "D:/Desktop/hw4/median.cpp",
+  "output": "CMakeFiles/my.dir/median.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/hw4/build",
+  "command": "C:\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\my.dir\\Student_info.cpp.obj -c D:\\Desktop\\hw4\\Student_info.cpp",
+  "file": "D:/Desktop/hw4/Student_info.cpp",
+  "output": "CMakeFiles/my.dir/Student_info.cpp.obj"
+}
+]

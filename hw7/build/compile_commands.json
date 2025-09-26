@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/Desktop/c++/hw7/build",
+  "command": "C:\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\my.dir\\main.cpp.obj -c D:\\Desktop\\c++\\hw7\\main.cpp",
+  "file": "D:\\Desktop\\c++\\hw7\\main.cpp",
+  "output": "CMakeFiles\\my.dir\\main.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/c++/hw7/build",
+  "command": "C:\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\my.dir\\Core.cpp.obj -c D:\\Desktop\\c++\\hw7\\Core.cpp",
+  "file": "D:\\Desktop\\c++\\hw7\\Core.cpp",
+  "output": "CMakeFiles\\my.dir\\Core.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/c++/hw7/build",
+  "command": "C:\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\my.dir\\Grad.cpp.obj -c D:\\Desktop\\c++\\hw7\\Grad.cpp",
+  "file": "D:\\Desktop\\c++\\hw7\\Grad.cpp",
+  "output": "CMakeFiles\\my.dir\\Grad.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/c++/hw7/build",
+  "command": "C:\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\my.dir\\grade.cpp.obj -c D:\\Desktop\\c++\\hw7\\grade.cpp",
+  "file": "D:\\Desktop\\c++\\hw7\\grade.cpp",
+  "output": "CMakeFiles\\my.dir\\grade.cpp.obj"
+},
+{
+  "directory": "D:/Desktop/c++/hw7/build",
+  "command": "C:\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\my.dir\\Student_info.cpp.obj -c D:\\Desktop\\c++\\hw7\\Student_info.cpp",
+  "file": "D:\\Desktop\\c++\\hw7\\Student_info.cpp",
+  "output": "CMakeFiles\\my.dir\\Student_info.cpp.obj"
+}
+]

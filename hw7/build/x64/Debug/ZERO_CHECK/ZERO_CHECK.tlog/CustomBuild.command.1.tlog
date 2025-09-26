@@ -1,0 +1,10 @@
+^D:\DESKTOP\C++\HW7\BUILD\CMAKEFILES\137DF6D1DC5C195455D1E74523C9A120\GENERATE.STAMP.RULE
+setlocal
+C:\mingw64\bin\cmake.exe -SD:/Desktop/c++/hw7 -BD:/Desktop/c++/hw7/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Desktop/c++/hw7/build/hw-7.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
